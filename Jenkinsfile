@@ -8,12 +8,6 @@ pipeline {
     }
 
     stages {
-        stage('Checkout') {
-            steps {
-                git branch: 'main',
-                    url: 'https://github.com/vvce24cseaiml0094-collab/mavenproject/new/main'
-            }
-        }
 
         stage('Build') {
             steps {
