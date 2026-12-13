@@ -9,7 +9,7 @@ pipeline {
 
     environment {
         DOCKER_USER = 'm308'
-        IMAGE_NAME = 'basic-maven-project'
+        IMAGE_NAME = 'mavenproject'
     }
 
     stages {
